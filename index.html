@@ -1,0 +1,29 @@
+<!Doctype html>
+<html lang="am" data-theme="light">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>KK Green Lounge</title>
+	<meta name="theme-color" content="#1FBF6B">
+  <script>
+  	try{var p=localStorage.getItem('menu-theme')||'auto';document.documentElement.dataset.theme=p=='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):p;
+  	if(sessionStorage.getItem('seen'))document.documentElement.classList.add('seen')}catch(e){}
+  </script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Noto+Serif+Ethiopic:wght@400&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="menu">
+	<div id="splash"></div>
+	<header class="bar" id="bar"></header>
+	<main id="main"></main>
+	<footer id="foot"></footer>
+	<nav class="tabs" id="tabs" aria-label="Pages">
+		
+	</nav>
+<script src="menu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
